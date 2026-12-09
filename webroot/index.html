@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>کلون‌ساز</title>
+<link rel="stylesheet" href="internal/insets.css">
+<link rel="stylesheet" href="internal/colors.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>کلون‌ساز</h1>
+    <p id="subtitle">در حال بارگذاری…</p>
+  </div>
+  <button id="refresh" class="round" aria-label="تازه‌سازی">
+    <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.4-5.7M20 4v5h-5"/></svg>
+  </button>
+</header>
+<div id="banners"></div>
+<main id="view"></main>
+<div id="bar" hidden></div>
+<nav>
+  <button data-tab="clones">
+    <svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>
+    <span>کلون‌ها</span>
+  </button>
+  <button data-tab="new">
+    <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+    <span>ساخت</span>
+  </button>
+  <button data-tab="settings">
+    <svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8M14 5v4M8 15v4"/></svg>
+    <span>تنظیمات</span>
+  </button>
+</nav>
+<div id="sheet" hidden>
+  <div class="scrim"></div>
+  <section class="panel" role="dialog" aria-modal="true"></section>
+</div>
+<div id="busy" hidden><div class="box"><i></i><p></p></div></div>
+<div id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
